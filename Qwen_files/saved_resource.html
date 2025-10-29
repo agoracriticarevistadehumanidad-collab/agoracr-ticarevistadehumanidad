@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<!-- saved from url=(0012)about:srcdoc -->
+<html lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+      <style>
+        html,body {
+          margin: 0;
+          padding: 0;
+          width: 100%;
+          height: 100%;
+        }
+        * {
+          scrollbar-width: none;
+          -ms-overflow-style: none;
+        }
+        *::-webkit-scrollbar {
+          display: none;
+        }
+      </style>
+  </head>
+  <body>
+      <script nonce="">
+        window.onerror = function(e) {
+          window.parent.postMessage({
+            type: 'error',
+            error: e
+          }, '*')
+        }
+        window.alert = (s) => console.log(s);
+        window.confirm = (s) => console.log(s);
+        console.log('window html', window.innerHeight, Date.now())
+        window.onload = function() {
+          console.log('window html加载完毕', window.innerHeight, Date.now())
+        }
+      </script>
+      
+
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ágora Crítica - Revista de Humanidades de la UPN</title>
+    <style>
+        :root {
+            --primary-color: #FFC107;
+            --secondary-color: #212121;
+            --accent-color: #4CAF50;
+            --light-color: #FFFFFF;
+            --dark-color: #333333;
+            --gray-color: #F5F5F5;
+            --border-color: #E0E0E0;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: var(--primary-color);
+            padding: 1.5rem 1rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .logo {
+            width: 100px;
+            height: auto;
+        }
+        
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+        
+        .subtitle {
+            font-size: 1rem;
+            color: var(--secondary-color);
+            margin-top: 0.25rem;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.2rem;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+            padding: 0.5rem 0;
+            border-bottom: 2px solid transparent;
+        }
+        
+        nav a:hover,
+        nav a.active {
+            color: var(--accent-color);
+            border-bottom: 2px solid var(--accent-color);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        .section {
+            display: none;
+        }
+        
+        .section.active {
+            display: block;
+        }
+        
+        .hero {
+            background-color: var(--gray-color);
+            padding: 2.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .hero h1 {
+            font-size: 2.2rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--dark-color);
+        }
+        
+        .editorial-content,
+        .editorial-team-content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+        }
+        
+        .editorial-content h2,
+        .editorial-team-content h2 {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        
+        .editorial-content p,
+        .editorial-team-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        
+        .editorial-team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .team-member {
+            background-color: var(--gray-color);
+            padding: 1.2rem;
+            border-radius: 6px;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        .team-member h3 {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .team-member p {
+            margin: 0;
+            font-size: 1rem;
+        }
+        
+        .publications-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .publication-card {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+        }
+        
+        .publication-card h3 {
+            font-size: 1.3rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .publication-card .abstract {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            color: var(--dark-color);
+        }
+        
+        .publication-card a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        
+        .publication-card a:hover {
+            color: var(--secondary-color);
+            text-decoration: underline;
+        }
+        
+        .archive-list,
+        .collaborations-content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .archive-list h2,
+        .collaborations-content h2 {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        
+        .archive-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .archive-item {
+            padding: 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .archive-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .archive-item a {
+            text-decoration: none;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+        
+        .collaborations-content ul {
+            list-style-type: disc;
+            margin-left: 2rem;
+            margin-top: 1rem;
+        }
+        
+        .collaborations-content li {
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+        
+        .footer {
+            background-color: var(--secondary-color);
+            color: var(--light-color);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+        
+        .footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.8rem;
+            }
+            
+            .publications-grid,
+            .archive-items,
+            .editorial-team-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+
+
+    <header>
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="https://placehold.co/100x100/FFC107/212121?text=UPN" alt="Logo UPN" class="logo">
+                <div>
+                    <h1 class="logo-text">Ágora Crítica</h1>
+                    <p class="subtitle">Revista patrocinada por el Departamento de Humanidades - UPN, Sede Breña</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="https://qwenlm.io/#" class="nav-link active" data-section="inicio">Inicio</a></li>
+                    <li><a href="https://qwenlm.io/#" class="nav-link" data-section="equipo-editorial">Equipo Editorial</a></li>
+                    <li><a href="https://qwenlm.io/#" class="nav-link" data-section="publicaciones">Publicaciones</a></li>
+                    <li><a href="https://qwenlm.io/#" class="nav-link" data-section="archivo">Archivo</a></li>
+                    <li><a href="https://qwenlm.io/#" class="nav-link" data-section="colaboraciones">Colaboraciones</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <div class="container">
+        <!-- Inicio Section -->
+        <section id="inicio" class="section active">
+            <div class="hero">
+                <h1>Bienvenidos a Ágora Crítica</h1>
+                <p>Revista académica del Departamento de Humanidades de la Universidad Privada del Norte, Sede Breña. Espacio de diálogo crítico y reflexión humanística.</p>
+            </div>
+        </section>
+        
+        <!-- Equipo Editorial Section -->
+        <section id="equipo-editorial" class="section">
+            <div class="editorial-team-content">
+                <h2>Equipo Editorial</h2>
+                <div class="editorial-team-grid">
+                    <div class="team-member">
+                        <h3>Director Científico</h3>
+                        <p>Maestro Daniel Cárdenas Canales</p>
+                    </div>
+                    <div class="team-member">
+                        <h3>Editor</h3>
+                        <p>Daniel Cárdenas Canales</p>
+                    </div>
+                    <div class="team-member">
+                        <h3>Asistentes Editoriales</h3>
+                        <p>En proceso de conformación</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Publicaciones Section -->
+        <section id="publicaciones" class="section">
+            <div class="publications-grid">
+                <div class="publication-card">
+                    <h3>Rainbow Milk</h3>
+                    <div class="abstract">
+                        <p><em>Rainbow Milk</em> portrays distress not as an individual affliction requiring clinical intervention but as an insidious, intergenerational experience that circulates through familial silence and socio-cultural marginalization. At the same time, the novel illustrates how trauma can open pathways to self-expression and historical reclamation.</p>
+                    </div>
+                    <a href="https://qwenlm.io/#">Full article</a>
+                </div>
+                <div class="publication-card">
+                    <h3>Memoria y Resistencia en la Literatura Andina</h3>
+                    <div class="abstract">
+                        <p>Este artículo analiza las estrategias narrativas utilizadas por escritores andinos contemporáneos para preservar la memoria colectiva y resistir la homogenización cultural impuesta por discursos hegemónicos.</p>
+                    </div>
+                    <a href="https://qwenlm.io/#">Full article</a>
+                </div>
+                <div class="publication-card">
+                    <h3>Ética y Tecnología en la Era Digital</h3>
+                    <div class="abstract">
+                        <p>Una reflexión filosófica sobre los desafíos éticos que plantean las nuevas tecnologías y su impacto en la dignidad humana, la privacidad y las relaciones sociales.</p>
+                    </div>
+                    <a href="https://qwenlm.io/#">Full article</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Archivo Section -->
+        <section id="archivo" class="section">
+            <div class="archive-list">
+                <h2>Archivo de Ediciones</h2>
+                <div class="archive-items">
+                    <div class="archive-item">
+                        <a href="https://qwenlm.io/#">Vol. 1, No. 1 (2025)</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Colaboraciones Section -->
+        <section id="colaboraciones" class="section">
+            <div class="collaborations-content">
+                <h2>Colaboraciones</h2>
+                <p><em>Ágora Crítica</em> invita a investigadores, académicos y estudiantes a contribuir con artículos originales en el campo de las humanidades. Aceptamos colaboraciones en las siguientes áreas:</p>
+                <ul>
+                    <li>Literatura y estudios culturales</li>
+                    <li>Filosofía y ética</li>
+                    <li>Historia y memoria</li>
+                    <li>Lingüística y semiótica</li>
+                    <li>Arte y estética</li>
+                    <li>Estudios de género y diversidad</li>
+                    <li>Humanidades digitales</li>
+                </ul>
+                <p>Los manuscritos deben seguir las <strong>Normas para Autores</strong> disponibles en nuestra página web. El proceso de evaluación es doble ciego, y los artículos seleccionados se publican en formato digital con DOI asignado.</p>
+                <p>Para enviar su colaboración, contacte a la comisión editorial al correo: <strong>agoracriticarevistadehumanidad@gmail.com</strong></p>
+            </div>
+        </section>
+    </div>
+    
+    <footer class="footer">
+        <p>© 2025 Ágora Crítica - Revista de Humanidades de la Universidad Privada del Norte</p>
+        <p>Sede Breña, Lima, Perú | <a href="mailto:agoracriticarevistadehumanidad@gmail.com">Contacto</a> | <a href="https://qwenlm.io/#">Normas para Autores</a> | <a href="https://qwenlm.io/#">Política de Privacidad</a></p>
+    </footer>
+
+    <script nonce="">
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('.section');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Remove active class from all links and sections
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    sections.forEach(s => s.classList.remove('active'));
+                    
+                    // Add active class to clicked link
+                    this.classList.add('active');
+                    
+                    // Show corresponding section
+                    const sectionId = this.getAttribute('data-section');
+                    document.getElementById(sectionId).classList.add('active');
+                });
+            });
+        });
+    </script>
+
+
+
+
+  
+  </body></html>
